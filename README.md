@@ -245,21 +245,21 @@ Business-Intelligence-Dashboard-Portfolio/
 
 ## Amazon Sales Dashboardgit init
 
-```markdown
+
 ![Amazon Dashboard](dashboard/Amazon.png)
-```
+
 
 ## Netflix Content Dashboard
 
-```markdown
+
 ![Netflix Dashboard](dashboard/Netflix.png)
-```
+
 
 ## World Population Dashboard
 
-```markdown
+
 ![World Population Dashboard](<dashboard/World population.png>)
-```
+
 
 ---
 
